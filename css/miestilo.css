@@ -1,0 +1,202 @@
+body{
+    background-color: beige;
+}
+
+#topbar{
+    background-color:#000f1c ;
+    color: white;
+    padding-top: 10px;
+    padding-bottom: 10px ;
+}
+
+#topbar a{
+    color: white;
+    text-decoration: none;
+}
+
+#topbar i{
+    margin-left: 10px;
+}
+
+#menu{
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+#menu a{
+    color: black;
+    text-decoration: none;
+}
+
+.textomediano{
+    font-size: 30px !important;
+    font-weight: bold;
+}
+
+#hero{
+    background-image: url("../img/fondo\ mio.png");
+    background-size: cover;
+    background-position: center;
+    height: 600px;
+}
+
+.azulito{
+    color: #cf7311;
+}
+
+.sombras{
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+
+#info-extra{
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.margen{
+    padding-top: 60px;
+    padding-bottom: 60px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+
+.icono-grande{
+    font-size: 50px;
+    color: #106eea;
+}
+
+.icono-grande_fondo_azul{
+    font-size: 50px;
+    color: #ffffff;
+    background-color: #106eea;
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.margen_30{
+    margin: 30px;
+}
+
+.margen_lados{
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.titulo_peque{
+    color: #034dae;
+    font-weight: bold;
+    background-color: aliceblue;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+#About_us{
+    padding-top: 50px;
+    padding-bottom: 50px;
+    background-color:#000f1c ;
+}
+
+.marge_10{
+    margin-right: 20px;
+}
+
+.bold{
+    font-weight: bold;
+}
+
+.margen_10{
+    margin-left: 40px;
+}
+
+#footer{
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+#servicepag{
+    padding-top: 30px;
+    padding-bottom: 30px;
+    background-color:#000f1c ;
+    color: aliceblue;
+    text-align: center;
+}
+
+.margen_ladosinterior_20{
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.margen_arriba_20{
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.margen_cartitas{
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 10PX;
+    padding-right: 10px;
+}
+
+.sombra_cuadrada{
+    box-shadow: rgba(9, 30, 66, 0.25) 0px 1px 1px, rgba(9, 30, 66, 0.13) 0px 0px 1px 1px;
+}
+
+.bitcount{
+  font-family: "Bitcount Grid Double", system-ui;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "CRSV" 0.5,
+    "ELSH" 0,
+    "ELXP" 0;
+}
+
+.merriweather {
+  font-family: "Merriweather", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+.colorblanco{
+    color: aliceblue;
+}
+
+
+.card-custom {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 20px;
+  width: 100%;
+  height: 100%;
+}
+
+/* Ajustar imágenes */
+.card-custom img {
+  max-width: 60%;
+  height: auto;
+  margin: 0 auto 15px auto;
+  display: block;
+}
+
+
+.sombras {
+  min-height: 250px; /* puedes ajustar: 250px, 300px, etc. */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Ajuste de imágenes */
+.sombras img {
+  max-height: 150px; /* controla el tamaño dentro de la card */
+  object-fit: contain;
+}
